@@ -19,7 +19,10 @@ description: >
 
 ## ディレクトリ構成
 
-- `.skills/<skill-name>/SKILL.md`（必須）
+共用SKILLは `.skills/<skill-name>/` に作成。
+各LLMのSKILLは `.claude/skills/<skill-name>` のように作成。
+
+- `SKILL.md` （必須）
 - `references/`（任意：詳細仕様やチェックリスト。本文から参照されたときのみ読む）
 - `scripts/`（任意：検証・整形などの実行スクリプト）
 - `assets/`（任意：出力テンプレート）
