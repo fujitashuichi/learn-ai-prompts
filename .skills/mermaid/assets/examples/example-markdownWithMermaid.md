@@ -22,6 +22,9 @@ CallFuncA & CallFuncB --> End[終了]
 
 ```mermaid
 sequenceDiagram
+    participant Alice as アリス
+    participant John as ジョン
+
     Alice->>+John: Hello John, how are you?
     Alice->>+John: John, can you hear me?
     John-->>-Alice: Hi Alice, I can hear you!

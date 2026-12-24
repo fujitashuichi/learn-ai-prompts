@@ -1,14 +1,21 @@
 ---
 name: skill-creator
 description: >
-  要件から Agent Skills 用の SKILL.md と補助ファイル（references/, scripts/, assets/）を
-  作成・更新するスキル。「スキルを作って」「SKILL.md にまとめて」「手順を skill 化」
-  と言われたときに使う。
+  要件から Agent Skills 用の SKILL.md と関連ファイルを作成・更新する。
+  「スキルを作って」「SKILL.md にまとめて」「手順を skill 化」などと言われたときに使う。
 ---
 
-# Skill Creator
+# SKILL 作成手順
 
-ユーザーの作業手順や制約をもとに、再利用可能な `SKILL.md` を作成する。
+## 実行手順
+
+> [!IMPORTANT]
+> 個別LLMの他に、`.skills`ディレクトリで汎用SKILLを配布している。
+> 作業時には「どのLLM用のSKILLが対象か（あるいは汎用か）」を確認すること。
+
+1. ユーザーから新しいスキルの要件と手順をヒアリングする
+2. `.skills/markdown/SKILL.md`を読み込み、ルールを確認する
+3. 読み込んだルールに従い、必要なファイルを作成・更新する
 
 ## ディレクトリ構成
 
