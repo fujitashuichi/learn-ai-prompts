@@ -1,0 +1,19 @@
+version: '3'
+
+tasks:
+  default:
+    desc: タスク一覧
+    cmds:
+      - task --list
+
+  ollama:up:
+    desc: ollamaを compose up する
+    cmd: docker compose -f ./ollama/compose.yaml up
+
+  ollama:exec:
+    desc: 動作中のコンテナに入る
+    cmd: docker exec -it ollama bash
+
+  ollama:down:
+    desc: ollamaを compose down する
+    cmd: docker compose -f ./ollama/compose.yaml down
