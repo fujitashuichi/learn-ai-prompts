@@ -1,0 +1,20 @@
+{
+  "config": {
+    "default": true
+  },
+  "overrides": [
+    {
+      "filter": ["**/SKILL.md", "**/SKILLS.md", ".skills/**/*.md"],
+      "combine": "merge",
+      "config": {
+        "MD013": false, // 行の長さ制限を無効化
+        "MD022": false, // 見出し前後の空行強制を無効化
+        "MD024": false, // 重複見出しの禁止を無効化
+        "MD032": false, // リスト前後の空行強制を無効化
+        "MD033": false, // XML/HTMLタグの許可
+        "MD036": false, // 太字の見出し代用を許可
+        "MD041": false  // 先頭行の見出し強制を無効化（YAMLフロントマター用）
+      }
+    }
+  ]
+}
