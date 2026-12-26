@@ -4,7 +4,7 @@
   },
   "overrides": [
     {
-      "filter": ["**/SKILL.md", "**/SKILLS.md", ".skills/**/*.md"],
+      "filter": ["**/SKILL.md", "**/SKILLS.md", "**/skills/**/*.md"],
       "combine": "merge",
       "config": {
         "MD013": false, // 行の長さ制限を無効化
