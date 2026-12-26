@@ -10,16 +10,16 @@ description: >
 ## 実行手順
 
 > [!IMPORTANT]
-> 個別LLMの他に、`.skills`ディレクトリで汎用SKILLを配布している。
+> 個別LLMの他に、`.agents/skills`ディレクトリで汎用SKILLを配布している。
 > 作業時には「どのLLM用のSKILLが対象か（あるいは汎用か）」を確認すること。
 
 1. ユーザーから新しいスキルの要件と手順をヒアリングする
-2. `.skills/markdown/SKILL.md`を読み込み、ルールを確認する
+2. `.agents/skills/markdown/SKILL.md`を読み込み、ルールを確認する
 3. 読み込んだルールに従い、必要なファイルを作成・更新する
 
 ## ディレクトリ構成
 
-共用SKILLは `.skills/<skill-name>/` に作成。
+共用SKILLは `.agents/skills/<skill-name>/` に作成。
 各LLMのSKILLは `.claude/skills/<skill-name>` のように作成。
 
 - `SKILL.md` （必須）

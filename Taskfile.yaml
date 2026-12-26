@@ -18,7 +18,23 @@ tasks:
     desc: ollamaを compose down する
     cmd: docker compose -f ./ollama/compose.yaml down
 
+
+  symlink:claude:
+    desc: claude用のシンボリックリンクを張り、リンク切れを削除する
+    cmd: sh scripts/symlink-skills.sh .agents/skills .claude/skills
+
+  symlink:codex:
+    desc: .codex用のシンボリックリンクを張り、リンク切れを削除する
+    cmd: sh scripts/symlink-skills.sh .agents/skills .codex/skills
+
+  symlink:all:
+    desc: 全AI用のシンボリックリンクを張り、リンク切れを削除する
+    cmds:
+      - task symlink:claude
+      - task symlink:codex
+
   setup:
     desc: リポジトリのセットアップ
     cmds:
       - git config core.symlinks true
+      - task symlink:all
