@@ -17,3 +17,8 @@ tasks:
   ollama:down:
     desc: ollamaを compose down する
     cmd: docker compose -f ./ollama/compose.yaml down
+
+  setup:
+    desc: リポジトリのセットアップ
+    cmds:
+      - git config core.symlinks true

@@ -12,7 +12,7 @@ description: >
 
 1. 図にする対象（処理、登場人物、分岐条件）と出力先を依頼内容から特定する
 2. 下記の「図の種類の選択」に従い、図の種類を決める
-3. [references/rules.md](references/rules.md)を読み込み、構文ルールを確認する
+3. [references/rules.md](./references/rules.md)を読み込み、構文ルールを確認する
 4. 下記の「記述例」から、該当する例だけを読み込む
 5. ルールに従って図を作成・編集する
 6. `references/rules.md`の「出力前のセルフチェック」を実施し、違反があれば修正してから出力する
@@ -36,9 +36,9 @@ description: >
 
 記述例と`references/rules.md`が食い違う場合は、`references/rules.md`を優先する。
 
-- Markdownに埋め込む場合: [example-markdownWithMermaid.md](assets/examples/example-markdownWithMermaid.md)
-- フローチャートの`.mmd`: [example-flowchart.mmd](assets/examples/example-flowchart.mmd)
-- シーケンス図の`.mmd`: [example-sequenceDiagram.mmd](assets/examples/example-sequenceDiagram.mmd)
+- Markdownに埋め込む場合: [example-markdownWithMermaid.md](./assets/example-markdownWithMermaid.md)
+- フローチャートの`.mmd`: [example-flowchart.mmd](./assets/example-flowchart.mmd)
+- シーケンス図の`.mmd`: [example-sequenceDiagram.mmd](./assets/example-sequenceDiagram.mmd)
 
 ## 禁止事項
 

@@ -1,0 +1,11 @@
+flowchart TD
+
+StartAnything[開始] --> IsTrue[条件分岐]
+
+CallFuncA[処理A] 
+CallFuncB[処理B]
+
+IsTrue -->|True| CallFuncA
+IsTrue -->|False| CallFuncB
+
+CallFuncA & CallFuncB --> End[終了]
