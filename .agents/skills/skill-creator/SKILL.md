@@ -29,6 +29,10 @@ description: >
 
 原則1階層とする。分類がある場合は、`references/example-skill-creation.md`のようにプレフィックスを用いて分類する。
 
+## リンク表記
+
+参照ファイルおよびURLへのリンクは、`[description or filename](./references/rules.md)`のように記述する。
+
 ## 作成手順
 
 ### 1. 要件を確定する
