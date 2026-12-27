@@ -17,6 +17,10 @@ tasks:
     desc: ollama, ope-webui, open-terminalを終了
     cmd: docker compose -f ./compose.yaml down
 
+  ollama:exec:
+    desc: ollamaのコンテナに入る
+    cmd: docker exec -it ollama bash
+
   symlink:claude:
     desc: claude用のシンボリックリンクを張り、リンク切れを削除する
     cmd: sh scripts/symlink-skills.sh .agents/skills .claude/skills
