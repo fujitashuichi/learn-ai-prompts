@@ -1,6 +1,7 @@
 ## costom
 .claude/skills/**/*
 .codex/skills/**/*
+workspace
 
 # Created by https://www.toptal.com/developers/gitignore/api/dotenv,windows,macos,linux,node
 # Edit at https://www.toptal.com/developers/gitignore?templates=dotenv,windows,macos,linux,node

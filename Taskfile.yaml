@@ -6,18 +6,16 @@ tasks:
     cmds:
       - task --list
 
-  ollama:up:
-    desc: ollamaを compose up する
-    cmd: docker compose -f ./ollama/compose.yaml up
+  local-llm:up:
+    desc: ollama, open-webui, open-terminalを起動
+    cmds:
+      - docker compose -f ./ollama/compose.yaml down
+      - docker compose -f ./compose.yaml up -d
+      - echo "OpenWebUI:http://localhost:3000"
 
-  ollama:exec:
-    desc: 動作中のコンテナに入る
-    cmd: docker exec -it ollama bash
-
-  ollama:down:
-    desc: ollamaを compose down する
-    cmd: docker compose -f ./ollama/compose.yaml down
-
+  local-llm:down:
+    desc: ollama, ope-webui, open-terminalを終了
+    cmd: docker compose -f ./compose.yaml down
 
   symlink:claude:
     desc: claude用のシンボリックリンクを張り、リンク切れを削除する
