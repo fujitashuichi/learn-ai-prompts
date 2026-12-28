@@ -27,10 +27,10 @@ services:
     deploy:
       resources:
         limits:
-          cpus: '4.00'
-          memory: 8G
+          cpus: ${CPUS_CORE_LIMIT}
+          memory: ${MEMORY_LIMIT}
         reservations:
           devices:
-            - driver: nvidia
+            - driver: ${GPU_DRIVER}
               count: all
               capabilities: [gpu]
