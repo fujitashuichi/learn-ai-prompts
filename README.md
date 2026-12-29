@@ -19,9 +19,12 @@ task setup
 ```sh
 task symlink:claude
 task symlink:codex
-
+...
 task symlink:all
 ```
+
+> GitBashなど、少なくともBash環境で動作します。
+> また、Macでの動作はサポートできません。
 
 ## Local LLM
 
