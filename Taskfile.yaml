@@ -1,7 +1,9 @@
 version: '3'
 
 includes:
-  ai: ./Taskfile.ai.yaml
+  ai:
+    taskfile: ./scripts/Taskfile.yaml
+    dir: ./scripts
 
 tasks:
   default:
@@ -29,4 +31,4 @@ tasks:
     desc: リポジトリのセットアップ
     cmds:
       - git config core.symlinks true
-      - task ai:symlink:all
+      - task: ai:symlink:all
