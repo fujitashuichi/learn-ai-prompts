@@ -17,10 +17,10 @@ task setup
 各AIの`skills/<skill-name>`から`.agents/skills/<skill-name>`にリンクします。
 
 ```sh
-task symlink:claude
-task symlink:codex
+task ai:symlink:claude
+task ai:symlink:codex
 ...
-task symlink:all
+task ai:symlink:all
 ```
 
 > symlinkの自動化は思案中です。
