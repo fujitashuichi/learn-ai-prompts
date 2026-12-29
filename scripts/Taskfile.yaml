@@ -1,0 +1,22 @@
+version: '3'
+
+tasks:
+  symlink:claude:
+    desc: 共有スキルを配布し、リンク切れを削除する（claude）
+    cmd: sh symlink-skills.sh ../.agents/skills ../.claude/skills
+
+  symlink:codex:
+    desc: 共有スキルを配布し、リンク切れを削除する（codex）
+    cmd: sh symlink-skills.sh ../.agents/skills ../.codex/skills
+
+  symlink:gemini:
+    desc: 共有スキルを配布し、リンク切れを削除する（gemini）
+    cmd: sh symlink-skills.sh ../.agents/skills ../.gemini/skills
+
+
+  symlink:all:
+    desc: 全AI用のシンボリックリンクを張り、リンク切れを削除する
+    cmds:
+      - task: symlink:claude
+      - task: symlink:codex
+      - task: symlink:gemini

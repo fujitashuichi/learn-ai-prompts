@@ -19,9 +19,13 @@ task setup
 ```sh
 task symlink:claude
 task symlink:codex
-
+...
 task symlink:all
 ```
+
+> symlinkの自動化は思案中です。
+>
+> shを使っており、少なくとも Git Bash で動作していますが、OS差異が残っていると考えられます。
 
 ## Local LLM
 
