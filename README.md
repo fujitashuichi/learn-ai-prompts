@@ -23,8 +23,9 @@ task symlink:codex
 task symlink:all
 ```
 
-> GitBashなど、少なくともBash環境で動作します。
-> また、Macでの動作はサポートできません。
+> symlinkの自動化は思案中です。
+>
+> shを使っており、少なくとも Git Bash で動作していますが、OS差異が残っていると考えられます。
 
 ## Local LLM
 
